@@ -30,6 +30,7 @@ The owner sends updates in two shapes. Each has a checklist below:
 | `fonts/` | Self-hosted Fraunces (headings) and Inter (body) |
 | `images/events/YYYY-MM/` | Photos from that month's event |
 | `images/photos/` | Photos whose event isn't known |
+| `images/candid-seal-silver-2026.svg` | Candid's Silver Transparency 2026 seal (Candid's official SVG). In every page's footer under the tagline and, larger, in the contact page's `#transparency` section, each linking to our Candid profile. When a new year's seal is earned, add it under a new file name and update all pages and the contact copy |
 | `images/email.svg`, `email-light.svg` | The email address drawn as outlines (anti-scraping). Never write the address as plain text or `mailto:`, including in alt text: use `alt="info at repaircafepeninsula dot org"` |
 | `tools/make_photos.py` | Turns an original photo into the web sizes (see [Photos](#photos)) |
 | `tools/make_share_image.py` | Crops a photo into the 1200×630 link-preview image (see [Share images](#share-images)) |
@@ -37,7 +38,7 @@ The owner sends updates in two shapes. Each has a checklist below:
 
 Every page repeats the same header and footer markup, adjusted for its depth:
 `""` on the home page, `../` one level down, `../../` on recap pages. A change to
-the nav or footer must be made on all eight pages (home, about, faq, contact, volunteer,
+the nav or footer must be made on every page (home, about, faq, contact, volunteer,
 past-events and each recap). Every menu item opens a real page, not an anchor on the home
 page: Google for Nonprofits rejected the site as a "single-page layout" when it did.
 
